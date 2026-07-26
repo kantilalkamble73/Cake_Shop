@@ -1,0 +1,4 @@
+target
+/.mvn/maven-cache
+/.mvn/repository
+.idea
